@@ -9,3 +9,5 @@ langchain-huggingface
 sentence-transformers
 faiss-cpu
 pypdf
+langchain_tavily
+langchain-google-genai
